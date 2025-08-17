@@ -5,6 +5,7 @@ yarn-error.log*
 pnpm-debug.log*
 logs/
 coverage/
+node_modules/
 
 # build & cache
 dist/
