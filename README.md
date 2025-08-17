@@ -38,7 +38,6 @@ The service is a monolithic application built with **NestJS**, a progressive Nod
 
     ```bash
     git clone https://github.com/neatneuron/url-shortener-be.git
-    ```
     cd url-shortener-be
     ```
 
